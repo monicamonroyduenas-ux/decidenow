@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DecideAhora</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Avenir Next', 'Calibri', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-pink-300 via-purple-300 to-purple-400 text-gray-800">
+  <!-- Hero -->
+  <section class="relative bg-cover bg-center h-screen flex items-center justify-center text-center" style="background-image: url('https://img.freepik.com/foto-gratis/simbolos-salen-bombilla-encima-libro_53876-13777.jpg');">
+    <div class="bg-black bg-opacity-50 p-8 rounded-lg">
+      <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">Elige tu camino con claridad</h1>
+      <p class="text-xl text-white mb-6">Una decisión que no da miedo, gracias a DecideAhora</p>
+      <a href="#contacto" class="bg-white text-purple-700 hover:bg-purple-100 px-6 py-3 rounded-full text-lg font-semibold">Empezar ahora</a>
+    </div>
+  </section>
+
+  <!-- Sobre DecideAhora -->
+  <section class="py-16 px-4 md:px-24 bg-white bg-opacity-80">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">¿Qué es DecideAhora?</h2>
+      <p class="text-lg text-gray-700 mb-10">Una herramienta para estudiantes, padres y madres que quieren tomar decisiones educativas informadas y con tranquilidad. Compara estudios, sueldos, motivaciones y conecta con personas reales que ya han pasado por ahí.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <img src="https://img.freepik.com/foto-gratis/jovenes-sonriendo-trabajando-equipo-oficina_1303-15667.jpg" alt="Mentoría 1:1" class="rounded-lg shadow-md mb-4 w-full h-60 object-cover">
+          <h3 class="font-semibold text-xl">Mentoría realista</h3>
+          <p>Habla con estudiantes reales que ya eligieron y pueden contarte su experiencia sin filtros.</p>
+        </div>
+        <div>
+          <img src="https://img.freepik.com/foto-gratis/vista-frontal-mujer-trabajando-computadora-portatil-casa_23-2148788963.jpg" alt="Test motivacional" class="rounded-lg shadow-md mb-4 w-full h-60 object-cover">
+          <h3 class="font-semibold text-xl">Test de motivación</h3>
+          <p>Descubre si lo que te bloquea es falta de información o un tema emocional. ¡Y desbloquéalo!</p>
+        </div>
+        <div>
+          <img src="https://img.freepik.com/foto-gratis/empresario-caucasico-haciendo-cuentas-financieras_53876-138063.jpg" alt="Comparador" class="rounded-lg shadow-md mb-4 w-full h-60 object-cover">
+          <h3 class="font-semibold text-xl">Comparador de sueldos</h3>
+          <p>Conoce la realidad laboral de cada estudio: inserción, salario, estabilidad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section class="py-16 px-4 md:px-24 bg-white bg-opacity-90">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-10">Lo que dicen quienes ya decidieron</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-lg shadow-lg p-6">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Testimonio 1" class="w-24 h-24 mx-auto rounded-full mb-4">
+          <p class="italic text-gray-700 mb-2">"Gracias a DecideAhora descubrí una FP que ni me había planteado. Hoy estoy feliz estudiando lo que me motiva."</p>
+          <p class="font-semibold">Clara, 18 años</p>
+        </div>
+        <div class="bg-white rounded-lg shadow-lg p-6">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Testimonio 2" class="w-24 h-24 mx-auto rounded-full mb-4">
+          <p class="italic text-gray-700 mb-2">"Poder hablar con un estudiante universitario de mi misma carrera fue lo que me hizo decidirme. Una pasada."</p>
+          <p class="font-semibold">Iván, 17 años</p>
+        </div>
+        <div class="bg-white rounded-lg shadow-lg p-6">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Testimonio 3" class="w-24 h-24 mx-auto rounded-full mb-4">
+          <p class="italic text-gray-700 mb-2">"Como madre, necesitaba entender sin presionar. La guía interactiva nos ayudó muchísimo a hablar en casa."</p>
+          <p class="font-semibold">María, madre de Lucía (18)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de contacto -->
+  <section id="contacto" class="py-16 px-4 md:px-24 bg-white bg-opacity-90">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-6">¿Quieres saber más?</h2>
+      <form action="https://tu-endpoint-aqui.com" method="POST" class="space-y-4">
+        <div>
+          <label for="nombre" class="block font-medium mb-1">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required class="w-full border border-gray-300 p-3 rounded">
+        </div>
+        <div>
+          <label for="email" class="block font-medium mb-1">Email</label>
+          <input type="email" id="email" name="email" required class="w-full border border-gray-300 p-3 rounded">
+        </div>
+        <div>
+          <label for="mensaje" class="block font-medium mb-1">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required class="w-full border border-gray-300 p-3 rounded"></textarea>
+        </div>
+        <button type="submit" class="bg-purple-600 text-white px-6 py-3 rounded hover:bg-purple-700">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 bg-gray-100 text-sm text-gray-600">
+    © 2025 DecideAhora · Contacto: <a href="mailto:hola@decideahora.es" class="underline">hola@decideahora.es</a>
+  </footer>
+</body>
+
+</html>
